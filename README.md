@@ -35,10 +35,3 @@ Ordered from private highlights to public projects by impact so visitors can sca
 | [CurveQz/sports_day](https://github.com/CurveQz/sports_day) | Public | Python, NumPy, Pandas, SciPy | Balanced team assignment using a Genetic Algorithm (chromosome, crossover, mutation, Wasserstein fitness). *(ใช้ Genetic Algorithm จัดทีมให้สมดุล)* |
 | [my_mini_project](https://github.com/SanuchaSondech/my_mini_project) | Public | Python, Java, Vanilla JS | Six early hand-coded projects: restaurant VIP `Queue` + CSV, score analyzer, Java MVC, and JS typing game. *(รวม 6 มินิโปรเจกต์ฝึกเขียนด้วยมือ)* |
 | [my_learning](https://github.com/SanuchaSondech/my_learning) | Public | Python, Java, JS, HTML/CSS, ML/NLP | Coursework archive, language exercises, web homework (`MyWebPage`, `MyResume`), and class ML/NLP notebooks. *(คลังแบบฝึกหัดและการบ้านทั้งหมด)* |
-
----
-
-## Contact
-
-- Email: sanucha.son@gmail.com
-- LinkedIn: Coming soon
